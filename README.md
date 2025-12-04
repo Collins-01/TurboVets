@@ -10,11 +10,7 @@ A beautiful, production-ready Flutter messaging app with clean MVVM architecture
 
 **Tech Stack:** Flutter, Dart, Hive
 
-**GitHub Repository:**
-
-```
-https://github.com/Collins-01/Realtime-Messaging-UI-With-Hive-Database
-```
+**GitHub Repository:** [Collins-01/Realtime-Messaging-UI-With-Hive-Database](https://github.com/Collins-01/Realtime-Messaging-UI-With-Hive-Database)
 
 ---
 
@@ -24,11 +20,7 @@ Internal admin dashboard built with Angular and Tailwind CSS. Features ticket ma
 
 **Tech Stack:** Angular 21, Tailwind CSS v4, Angular Signals
 
-**GitHub Repository:**
-
-```
-https://github.com/Collins-01/Angular-Dashboard
-```
+**GitHub Repository:** [Collins-01/Angular-Dashboard](https://github.com/Collins-01/Angular-Dashboard)
 
 ---
 
