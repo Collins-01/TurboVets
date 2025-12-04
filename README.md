@@ -4,6 +4,14 @@ This repository contains two full-stack applications developed as part of the Tu
 
 ---
 
+## 🎥 Video Demo
+
+**Watch the complete project walkthrough:** [📹 View Demo Video](https://drive.google.com/file/d/1TLjmTDpN9CFtxpbvbWHNagYckeFWXtgn/view?usp=sharing)
+
+> Click the link above to see both projects in action with detailed explanations of features and implementation.
+
+---
+
 ## � Project 1: Messaging App
 
 A beautiful, production-ready Flutter messaging app with clean MVVM architecture, Hive database persistence, custom splash screen, and emoji support.
